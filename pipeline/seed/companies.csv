@@ -1,0 +1,210 @@
+name,sector,hq,ats,slug,board_name,jobs_count,review_note,sample_locations
+9fin,fintech,London,ashby,9fin,,35,,London | New York | Malaysia | Brazil
+Abacus Insights,healthtech,Boston,greenhouse,abacusinsights,Abacus Insights,14,,India | Nepal | United States
+Abound,fintech,London,ashby,abound,,8,,London | Madrid | Milton Keynes
+Accurx,healthtech,London,ashby,accurx,,7,,London (Shoreditch)
+Addition Wealth,fintech,New York,lever,additionwealth,,9,,United States | Canada | France | India | Mexico
+Allica Bank,fintech,London,ashby,allica-bank,,21,,"Manchester Office | London Office | Remote, UK | Milton Keynes Office | Liverpool"
+Alloy,fintech,New York,greenhouse,alloy,Alloy,28,,"Remote | New York City | London, UK | Remote, United States | Remote, PT"
+Altruistiq,b2b_saas,London,ashby,altruistiq,,0,no open jobs,
+Anima,healthtech,London,ashby,anima,,7,,London | Remote | United States
+Anterior,healthtech,New York,ashby,anterior,,4,,New York
+Artificial Labs,fintech,London,ashby,artificial,,4,,London Office | Germany
+Aspora,fintech,London,ashby,aspora,,0,no open jobs,
+Attio,b2b_saas,London,ashby,attio,,25,,London | Poland | New York | All locations | United Kingdom
+Basecamp Research,b2b_saas,London,ashby,basecamp-research,,10,,Boston | London | Boston and London
+Baselane,fintech,New York,lever,baselane,,6,,Toronto | New York City
+Bayesian Health,healthtech,New York,ashby,bayesianhealth,,4,,Remote - US Only | Remote
+Beamery,b2b_saas,London,ashby,beamery,,8,,"London, UK"
+Betterment,fintech,New York,greenhouse,betterment,Betterment,14,,Betterment HQ - New York City
+Biofourmis,healthtech,Boston,greenhouse,biofourmis,Biofourmis,0,no open jobs,
+Birdie,healthtech,London,ashby,birdie,,4,,London
+Blink Health,healthtech,New York,greenhouse,blinkhealth,Blink Health,72,,"Chesterfield, MO | Pittsburgh, PA | Boise, ID | Remote | New York, NY; Pittsburgh, PA; St. Louis, MO"
+Camber,healthtech,New York,ashby,camber,,7,,"Remote | New York, NY"
+Capchase,fintech,New York,ashby,capchase,,8,,United States | Argentina | Dallas | Spain | Austin
+Capital on Tap,fintech,London,greenhouse,capitalontap,Capital on Tap,22,,London | Brighton | Manchester | Remote | Cardiff
+Capsa AI,fintech,London,ashby,capsa,,3,,New York City | London
+Catalant,b2b_saas,Boston,ashby,catalant,,8,,"Remote | Boston, MA, United States"
+CB Insights,b2b_saas,New York,ashby,cb-insights,,3,,New York
+CertifyOS,healthtech,New York,ashby,certifyos,,19,,"Bengaluru, India | Remote US | Pune, India"
+Chalk,b2b_saas,New York,ashby,chalk,,18,,"NY | SF | London | Dublin, Ireland | Singapore"
+Charta Health,healthtech,New York,ashby,chartahealth,,14,no job location mentions New York,San Francisco | Global Remote
+Chattermill,b2b_saas,London,ashby,chattermill,,0,no open jobs,
+Chronograph,fintech,New York,greenhouse,chronograph,Chronograph,12,,"London, England, United Kingdom | Brooklyn, New York, United States | Singapore | Remote"
+Circadia Health,healthtech,London,lever,circadiahealth,,56,,"Karachi | Los Angeles, CA | El Segundo | New York Metropolitan | Salt Lake City, UT"
+ClaimSorted,fintech,London,ashby,claimsorted,,17,,"Dallas, TX | London | New York | UK (Remote)"
+Clay,b2b_saas,New York,ashby,claylabs,,54,,San Francisco | New York | London
+ClearBank,fintech,London,ashby,clearbank,,9,,Paris Office - Hybrid | London Office - Hybrid | Amsterdam Office - Hybrid
+Cockroach Labs,b2b_saas,New York,greenhouse,cockroachlabs,Cockroach Labs,7,,"London, UK | New York, NY | New York, NY; San Mateo, CA | Global | New York, NY; Remote, United States; San Mateo, CA; Toronto, Canada"
+Cogna,b2b_saas,London,ashby,cogna,,4,,London
+Cognism,b2b_saas,London,greenhouse,cognism,Cognism,5,no job location mentions London,Warsaw | Paris | Poland; Warsaw | Poland
+Cohere Health,healthtech,Boston,greenhouse,coherehealth,Cohere Health,58,,"Hyderabad, Telangana, India | United States | Remote; United States | Remote"
+CoMind,healthtech,London,ashby,comind,,5,,"London, UK"
+ComplyAdvantage,fintech,London,greenhouse,complyadvantage,ComplyAdvantage,21,,"Singapore, Central Singapore, Singapore | London, England, United Kingdom | Manilla, Philippines | North Carolina, United States | Lisbon, Portugal"
+Conduct,b2b_saas,London,ashby,conduct,,33,,"London, UK | NYC, US | NYC, US or London, UK"
+CuspAI,b2b_saas,London,ashby,cuspai,,25,,"Amsterdam, NL | London, UK | Berlin, DE | Cambridge, UK | EMEA | Europe"
+Cutover,b2b_saas,London,greenhouse,cutover,Cutover,4,,Remote UK | Remote US
+Datafold,b2b_saas,New York,ashby,datafold,,2,,Europe | USA
+Dataiku,b2b_saas,New York,greenhouse,dataiku,Dataiku,32,,"France, Paris; United Kingdom, London | United States, New York | United States, Denver | United States, Remote | United States, San Francisco"
+Datarails,fintech,New York,greenhouse,datarails,Datarails,8,,"UK | Canada; United States | Tel Aviv-Yafo, Tel Aviv District, Israel | United States"
+Dexory,b2b_saas,London,greenhouse,dexory,Dexory,25,,UK Remote | United States | UK Remote & Travel | US Remote & Travel | UK with travel
+Doctronic,healthtech,New York,ashby,doctronic,,23,,USA | New York City | San Francisco | Los Angeles | New York
+Duco,fintech,London,greenhouse,duco,Duco,7,,"ul. Marii Curie Skłodowskiej 12 50-381 Wrocław Poland | 27 Goswell Rd., Barbican, London EC1M 7AN | 9 East 40th Street, Floor 6 New York, NY 10016"
+Duffel,b2b_saas,London,ashby,duffel,,12,,"United States | London | New York, United States | London, United Kingdom | New York"
+Dyno Therapeutics,healthtech,Boston,greenhouse,dynotherapeutics,Dyno Therapeutics,1,,"Remote; Watertown, Massachusetts, United States"
+Eleos Health,healthtech,Boston,greenhouse,eleoshealth,Eleos Health,16,,"US | Tel Aviv | United States | Tel Aviv District, Israel | Tel Aviv, Israel"
+ElevenLabs,b2b_saas,London,ashby,elevenlabs,,66,,United Kingdom | San Francisco | Poland | Remote | UAE 
+EliseAI,b2b_saas,New York,ashby,eliseai,,120,,New York City | Toronto | San Francisco | Austin | Remote
+Elliptic,fintech,London,ashby,elliptic,,21,,"New York, United States | Frankfurt | - | Washington, D.C. | London, United Kingdom"
+Encord,b2b_saas,London,ashby,encord,,33,,London | San Francisco | New York | India
+Enigma,fintech,New York,greenhouse,enigmaio,Enigma,6,,"New York, NY  | New York, NY or  Los Angeles, CA | New York, NY or Los Angeles, CA"
+Ethic,fintech,New York,greenhouse,ethic,Ethic,2,,"New York, NY"
+EvolutionIQ,fintech,New York,greenhouse,evolutioniq,EvolutionIQ,17,,"Chicago, IL or Remote | New York, NY | Chicago  or Remote | New York, NY or Remote | New York, Chicago,  or Remote"
+Extend,fintech,New York,ashby,extend,,5,,New York City
+Faculty,b2b_saas,London,ashby,faculty,,103,,Remote (UK) | London | Sydney | São Paulo
+Farsight AI,fintech,New York,ashby,farsight,,5,,New York City
+Flagstone,fintech,London,ashby,flagstone,,12,,London | London Office | Edinburgh
+Flo Health,healthtech,London,greenhouse,flohealth,Flo Health,35,,United States | Vilnius| Poland | Ukraine | Remote | London | Vilnius
+Flock,fintech,London,ashby,flock,,11,,London | Manchester | Leeds | Bristol
+Flume Health,healthtech,New York,greenhouse,flumehealth,Flume Health,2,,"New York, New York, United States, Remote"
+Form3,fintech,London,greenhouse,form3,Form3 - External,7,,"100% Remote (UK) | 100% Remote (US*) | 100% Remote (Europe*) | 100% Remote (Canada, ON)"
+Freetrade,fintech,London,ashby,freetrade,,4,,London 
+Fyxer AI,b2b_saas,London,ashby,fyxer,,0,no open jobs,
+Garner Health,healthtech,New York,greenhouse,garnerhealth,Garner Health,50,,"Remote | New York City, New York | New York, New York | New York, NY; Remote, United States"
+Generate Biomedicines,healthtech,Boston,greenhouse,generatebiomedicines,Generate Biomedicines,14,,"Somerville, MA | Remote"
+GoCardless,fintech,London,greenhouse,gocardless,GoCardless,27,,"Leeds, UK | Lisbon, Portugal | Paris, France | Riga, Latvia | London, UK"
+Gradient AI,fintech,Boston,greenhouse,gradientai,Gradient AI,5,,Boston | Remote
+Gradient Labs,b2b_saas,London,ashby,gradient-labs,,1,no job location mentions London,New York Office
+Granola,b2b_saas,London,ashby,granola,,27,,London | San Francisco Office  | New York City
+Griffin,fintech,London,ashby,griffin,,7,,London or remote within the UK
+Grow Therapy,healthtech,New York,ashby,grow-therapy,,34,,San Francisco | New York City | Remote
+Gynger,fintech,New York,lever,gynger,,1,,"New York City, NY"
+H1,healthtech,New York,lever,h1,,20,,US Remote | Hyderabad | UK Remote | New York | Switzerland
+Hadrius,fintech,New York,ashby,hadrius,,0,no open jobs,
+Headway,healthtech,New York,ashby,headway,,76,,"Remote | New York, NY | New York City | San Francisco, CA"
+Healx,healthtech,London,lever,healx,,0,no open jobs,
+Heron Data,fintech,New York,ashby,herondata,,2,,NYC
+Hi Marley,fintech,Boston,greenhouse,himarley,Hi Marley,15,,"Hybrid - Boston, MA"
+Hometap,fintech,Boston,greenhouse,hometap,Hometap,7,no job location mentions Boston,Remote
+Humaans,b2b_saas,London,ashby,humaans,,12,,London | San Francisco
+Hume AI,b2b_saas,New York,ashby,hume-ai,,6,no job location mentions New York,Hume AI HQ
+hyperexponential,fintech,London,ashby,hyperexponential,,41,,London (hybrid) | Warsaw (hybrid) | New York (hybrid)
+Immuta,b2b_saas,Boston,lever,immuta,,6,,"California | Remote USA | Columbus, OH | London | College Park, MD | Columbus, OH | Boston, MA"
+Imprint,fintech,New York,ashby,imprint,,25,,New York City | Remote | San Francisco
+incident.io,b2b_saas,London,ashby,incident,,24,,San Francisco | London | New York
+Iterative Health,healthtech,Boston,greenhouse,iterativehealth,Iterative Health,64,,"New York City, NY | Various Locations | Chesterfield, Virginia | Clifton, New Jersey | Decatur, Texas "
+iwoca,fintech,London,ashby,iwoca.co.uk,,45,,London | Berlin | Frankfurt | Leeds 
+Jack & Jill,b2b_saas,London,ashby,jack-jill,,12,,"London UK | San Francisco, CA | Central London | UK | United States"
+Jellyfish,b2b_saas,Boston,ashby,jellyfish,,8,,Remote - US | United States | Boston
+Juro,b2b_saas,London,ashby,juro,,2,,London (UK)
+Kafene,fintech,New York,ashby,kafene,,28,,"Panama City | Guatemala City | New York, NY | Atlanta, GA | Little Rock, AR"
+Kalepa,fintech,New York,greenhouse,kalepa,Kalepa,18,,"Chicago | New York | New York, NY | New York, New York, United States | Canada | United States"
+Kasisto,fintech,New York,greenhouse,kasisto,Kasisto,0,no open jobs,
+Latent Labs,healthtech,London,ashby,latentlabs,,6,,London | San Francisco
+Lawhive,b2b_saas,London,ashby,lawhive,,20,,London | New York City | United States | Charlotte | Pittsburgh
+Layer Health,healthtech,Boston,greenhouse,layerhealth,Layer Health,15,,"Boston, NYC or Remote US | Boston, Massachusetts, United States | Remote (United States) | Boston or NYC | Boston, Massachusetts, United States, New York, New York, United States"
+LemFi,fintech,London,ashby,lemfi,,27,,United States | London | France | Italy | Dublin
+Lightdash,b2b_saas,London,ashby,lightdash,,2,,Remote | London
+Limbic,healthtech,London,ashby,limbic,,9,,UK | United States | Canada
+Liquid AI,b2b_saas,Boston,ashby,liquid-ai,,21,,San Francisco | Boston | Tokyo | Washington D.C.
+Lithic,fintech,New York,greenhouse,lithic,Lithic,12,,"New York, New York, United States | Remote - USA; Remote - USA or Canada (British Columbia or Ontario) | Remote - USA | Remote - USA or Canada (British Columbia or Ontario) | Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, Netherlands, or Poland)"
+Manifold,healthtech,Boston,greenhouse,manifoldai,Manifold AI,3,,"Boston | Cambridge, MA"
+Marshmallow,fintech,London,ashby,marshmallow,,9,,Budapest | London
+Materialize,b2b_saas,New York,ashby,materialize,,5,,New York | New York/ Remote 
+Matillion,b2b_saas,Manchester,lever,matillion,,10,,"Manchester | United States | Australia | United Kingdom | Denver, CO"
+Maven AGI,b2b_saas,Boston,ashby,maven-agi,,2,,San Francisco  | Boston
+Maven Clinic,healthtech,New York,ashby,maven-clinic,,44,,"San Francisco, CA; Hybrid | Remote | New York, NY; Remote, US (Hub cities) | San Francisco, CA; Remote, US | New York, NY"
+Maybern,fintech,New York,ashby,maybern,,7,,New York Office
+Melio,fintech,New York,greenhouse,melio,Melio,0,no open jobs,
+Metaview,b2b_saas,London,ashby,metaview,,38,,London | San Francisco | New York City
+Mimica,b2b_saas,London,ashby,mimica,,27,,California | New York | United Kingdom | LATAM | Canada
+Mind Foundry,b2b_saas,London,greenhouse,mindfoundry,Mind Foundry,7,,"Oxford / Hybrid , England, United Kingdom | Gloucester, England, United Kingdom | London, England, United Kingdom"
+Modal,b2b_saas,New York,ashby,modal,,73,,New York | San Francisco | Stockholm | London | APAC
+Moneybox,fintech,London,ashby,moneybox,,10,,London | Remote
+MoonPay,fintech,London,lever,moonpay,,21,,"Amsterdam | New York - Hybrid | Portugal - Hybrid | Bengaluru, Karnataka | United States - Remote"
+Movable Ink,b2b_saas,New York,greenhouse,movableink,Movable Ink,19,,"Ontario, Canada | Canada | Canada  | Movable Ink - Toronto, Canada | Toronto"
+Multiverse,b2b_saas,London,ashby,multiverse,,20,,London
+Nasuni,b2b_saas,Boston,greenhouse,nasuni,Nasuni,21,,"Boston, Massachusetts, United States | Denver, Colorado, United States; Phoenix, Arizona, United States; Salt Lake City, Utah, United States; San Francisco, California, United States; Seattle, Washington, United States | Amsterdam, North Holland, Netherlands; Copenhagen, Capital, Denmark; Stockholm, Sweden | Hyderabad, Telangana, India | Remote - United States"
+Nayya,fintech,New York,greenhouse,nayya,Nayya,5,,"New York, NY (Hybrid)"
+Nitra,healthtech,New York,lever,nitra,,72,,"New York, New York, USA | Miami, Florida | Washington, District of Columbia, USA | Los Angeles, California | Taipei"
+Nomad Health,healthtech,New York,greenhouse,nomadhealth,Nomad Health,0,no open jobs,
+Norm AI,fintech,New York,ashby,norm,,29,,New York City | London | Washington D.C. | US - Remote
+Ocrolus,fintech,New York,ashby,ocrolus,,8,,United States | Noida | India
+Omnea,b2b_saas,London,ashby,omnea,,72,,London | Omnea | New York | DC | Seattle
+Ontra,b2b_saas,New York,ashby,ontra,,16,,United States | United Kingdom
+OpenEvidence,healthtech,Boston,ashby,openevidence,,0,no open jobs,
+Oshi Health,healthtech,New York,greenhouse,oshihealth,Oshi Health,1,no job location mentions New York,Remote
+Oviva,healthtech,London,ashby,oviva,,32,,Remote Poland | Remote Switzerland | Berlin | Bern | Remote Germany
+Owkin,healthtech,London,ashby,owkin,,8,no job location mentions London,Paris  | United States
+Paddle,fintech,London,ashby,paddle,,12,,UK | Singapore
+Parsley Health,healthtech,New York,greenhouse,parsleyhealth,Parsley Health,8,,"New York, New York, United States; Remote | Remote"
+Passthrough,fintech,New York,ashby,passthrough,,0,no open jobs,
+PathAI,healthtech,Boston,greenhouse,pathai,PathAI,16,,"Boston, MA or Remote  | Remote | Boston (Onsite), New York (Onsite) Preferred, or Remote | Boston, MA (Hybrid) | Boston, MA"
+Payhawk,fintech,London,greenhouse,payhawkio,Payhawk,94,,Paris | Amsterdam | Berlin | London | Munich
+Pearl Health,healthtech,New York,ashby,pearlhealth,,7,,"Seattle, New York City, Boston, or Remote | Florida, Texas, North Carolina, or Remote | New York City, Boston, or Remote"
+Permutive,b2b_saas,London,ashby,permutive,,4,,"New York, New York, United States | London, England"
+PhysicsX,b2b_saas,London,greenhouse,physicsx,PhysicsX,42,,"Singapore  | New York City | New York, United States | Singapore | London"
+Pinecone,b2b_saas,New York,ashby,pinecone,,10,,New York City | San Francisco | US Remote | Tel Aviv
+PolyAI,b2b_saas,London,greenhouse,polyai,PolyAI,4,,EMEA and North America | United Kingdom | United States
+Pontera,fintech,New York,greenhouse,pontera,Pontera,6,,"New York, New York, United States"
+Prolific,b2b_saas,London,greenhouse,prolific,Prolific ,37,,"Remote, UK | London or Remote within UK | Remote | Based within commutable distance of our London or New York hubs. | United Kingdom"
+Proof,b2b_saas,Boston,lever,proof,,4,,Remote | United States
+Public,fintech,New York,greenhouse,public,Public,5,,"New York, New York"
+Ravio,b2b_saas,London,ashby,ravio,,1,,London
+Reflexivity,fintech,New York,ashby,reflexivity,,0,no open jobs,
+Rho,fintech,New York,ashby,rho,,44,,NYC | San Francisco | Salt Lake City | Belgrade | Miami
+Rilla,b2b_saas,New York,ashby,rilla,,26,,New York City | London
+Rillet,fintech,New York,ashby,rillet,,46,,San Francisco | Remote | New York City | London
+Ro,healthtech,New York,lever,ro,,51,,"New York, NY | Romeoville, IL | Boynton Beach, FL | New York, NY or Remote | Los Angeles, CA"
+Rogo,fintech,New York,ashby,rogo,,99,,"New York City | London | Singapore | New York City or San Francisco | New York, New York,  United States"
+Salsify,b2b_saas,Boston,greenhouse,salsify,Salsify,12,,"Sydney | Portugal | Remote, Portugal | Remote - US | Remote - UK"
+Sardine,fintech,New York,ashby,sardine,,36,,"North America | Toronto, Ontario | United Arab Emirates | Europe | Washington, DC"
+Scan.com,healthtech,London,ashby,scan-com,,10,no job location mentions London,US Remote | New York City | Atlanta Office
+Scarlet,healthtech,London,ashby,scarlet,,18,,UK - London Office | Remote | Europe - Remote | UK - Remote | US - New York City Office
+Seccl,fintech,London,ashby,seccl,,15,,London | Bath | Dublin | Edinburgh
+Seldon,b2b_saas,London,ashby,seldon,,4,,San Francisco | London | Hybrid I USA
+SEON,fintech,London,ashby,seon,,15,,Budapest | London | Austin | UK - Remote | US - Remote
+Sequence,b2b_saas,London,ashby,sequence,,4,,London | New York City | NYC / London
+Signal AI,b2b_saas,London,ashby,signal-ai,,4,,London Office | Lisbon Office
+Sixfold,fintech,New York,greenhouse,sixfold,Sixfold,8,,"Remote, United States | Remote | New York, New York | London, England | London, England, United Kingdom"
+Skin Analytics,healthtech,London,ashby,skin-analytics,,7,,London hybrid (3 days in office)
+Slang.ai,b2b_saas,New York,lever,slangai,,4,,"Remote | New York, New York"
+Sokin,fintech,London,ashby,sokin,,55,,Toronto | New York City | San Francisco | London | Melbourne
+Speechmatics,b2b_saas,London,ashby,speechmatics,,8,,Belgrade | Mexico City | London | Cambridge | San Francisco
+Sprout.ai,fintech,London,ashby,sprout-ai,,0,no open jobs,
+Starburst,b2b_saas,Boston,greenhouse,starburst,Starburst,29,,"Boston, MA | United States | US, West | India | Warsaw, Poland"
+Stellar Health,healthtech,New York,ashby,stellar-health,,11,,Remote | New York City HQ
+Summer Health,healthtech,New York,ashby,summerhealth,,2,no job location mentions New York,Remote
+Sylvera,b2b_saas,London,ashby,sylvera,,10,,Singapore | London | Sao Paulo | United States
+Synthesia,b2b_saas,London,ashby,synthesia,,14,,London | Europe | US Remote | Austin | New York City
+Talkiatry,healthtech,New York,ashby,talkiatry,,185,,Iowa | Nebraska | West Virginia | Delaware | Missouri
+Tennr,healthtech,New York,ashby,tennr,,29,,New York City Office | Northeast Region | Remote
+Thought Machine,fintech,London,ashby,thought-machine,,26,,"United Kingdom, London | Portugal, Lisbon | Singapore | United States, New York, New York City"
+Tia,healthtech,New York,greenhouse,tia,Tia,21,,"Studio City, California, United States; West Hollywood, California, United States | Remote | Scottsdale, Arizona, United States | Culver City, California, United States | Los Angeles, California, United States"
+Tide,fintech,London,greenhouse,tide,Careers at Tide,81,,"United Kingdom | India, Hyderabad | India, Delhi NCR | Bulgaria | Romania"
+Tines,b2b_saas,London,greenhouse,tines,Tines,30,no job location mentions London,"Dublin, Ireland (Hybrid) | United States | Ireland | United States - Central (Remote); United States - East (Remote) | United States - East (Remote)"
+Titan,fintech,New York,ashby,titan,,13,,New York 
+Tomorrow Health,healthtech,New York,greenhouse,tomorrowhealth,Tomorrow Health,3,,Remote - US
+TORTUS,healthtech,London,ashby,tortus,,0,no open jobs,
+Tractable,fintech,London,ashby,tractable,,2,no job location mentions London,United States
+TrueLayer,fintech,London,ashby,truelayer,,5,,Ireland | Italy | United Kingdom
+Tulip,b2b_saas,Boston,greenhouse,tulip,Tulip Interfaces,62,,"Japan - Remote | Budapest, Hungary | Somerville, MA | Singapore | Munich, Germany"
+Unit,fintech,New York,ashby,unit,,1,no job location mentions New York,Tel Aviv Office
+Unmind,healthtech,London,ashby,unmind,,0,no open jobs,
+Valo Health,healthtech,Boston,greenhouse,valohealth,Valo Health,3,,"Lexington, Massachusetts, United States | Lexington, Massachusetts, United States; Remote | Lexington, Massachusetts, United States; Remote; San Francisco, California, United States"
+Vertice,b2b_saas,London,ashby,vertice,,38,,Brno | United States | London | New York City | Sydney
+Vestwell,fintech,New York,greenhouse,vestwell,Vestwell,31,,"New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ | Scottsdale, AZ | Austin, TX | Remote | New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ | King of Prussia, PA "
+Vira Health,healthtech,London,ashby,virahealth,,11,no job location mentions London,Remote
+Vise,fintech,New York,ashby,vise,,14,,"New York, NY"
+Vitesse,fintech,London,ashby,vitesse,,3,,London | USA
+Voy,healthtech,London,greenhouse,voy,Voy,77,,Wallingford | Cambridgeshire and Essex  | London HQ | Northampton | Rio de Janeiro e São Paulo
+Wayflyer,fintech,London,ashby,wayflyer,,17,,"Dublin | Remote Europe | Charlotte, North Carolina | London  | Sydney"
+Wordsmith AI,b2b_saas,London,ashby,wordsmith,,30,,New York | Edinburgh | London
+Writer,b2b_saas,New York,ashby,writer,,46,,"London, UK | New York City, NY | Chicago, IL | San Francisco, CA"
+Xapien,b2b_saas,London,ashby,xapien,,11,,"Xapien London | Xapien Boston, US "
+Zego,fintech,London,ashby,zego,,9,,London | Portugal | Halifax
+Zilch,fintech,London,ashby,zilch,,19,,Zilch UK | Zilch Lithuania 
+Zocdoc,healthtech,New York,greenhouse,zocdoc,Zocdoc,63,,"New York, NY; USA Remote | New York, NY | Pune, Maharashtra, India | New York, NY; Silicon Valley, CA; USA Remote | Silicon Valley, CA"
+ZOE,healthtech,London,ashby,zoe,,3,,Sydney | UK
+Zopa,fintech,London,lever,zopa,,32,,London | Manchester
+Zus Health,healthtech,Boston,ashby,zus-health,,4,,"Boston, MA | Remote, US"

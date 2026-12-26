@@ -1,0 +1,61 @@
+posting_id,company,title,team,label
+1438ddc6-426e-4f89-b6d4-2a831f54d114,Ro,"Pharmacy Operations Trainer - Romeoville, IL",Pharmacy,n
+6eb7fa62-bac6-4e12-84d9-a38e3df06b00,Capsa AI,Senior AI Engineer,Engineering,y
+822b7f3e-253a-4f8a-abbc-856cfc557baa,Modal,Head of IT,Engineering Department,n
+afdcf807-b9af-4580-a6a3-2b8ddb10a4e9,Beamery,"Senior Data Engineer, Data Foundry",Engineering,y
+78657070-060a-4026-bdd2-d1230d9a0b2b,Mimica,Senior/Lead Python Engineer - Remote (UK),Machine Learning,y
+5baaf6bb-a283-453d-a8aa-41d70da3f883,EvolutionIQ,Technical Engagement Manager / Account Manager (AI / SaaS),Client Services,n
+04825121-eb56-4fd2-a0e8-5bc3bd0ae50d,ElevenLabs,Research Engineer,Research Engineering,n
+1afe1539-8b93-45cf-98ff-8c5d9dfd03ad,GoCardless,Data Engineer,Product Development,n
+5c23d5ad-c989-422e-ba90-a4c7f09e5335,Circadia Health,Senior Data Engineer,Engineering,y
+fcd113d0-8fae-4030-91f1-b027a012c3d0,Beamery,"Staff Data Engineer, Data Foundry",Engineering,y
+e072da96-3fad-424f-9234-491a024f86cf,Enigma,"Senior Software Engineer, Match Team",Engineering,n
+dc8a2935-4bcb-40c1-8c30-96bfc8bae091,Prolific,"Human Data Quality Analyst, AI Business",Services,n
+1c16d0bf-d187-4f6a-a8d4-e9e570d363c4,Limbic,Senior AI/ML Engineer,AI & Research,y
+6fae4634-d815-4235-8480-fb016aeac7d1,Cohere Health,"Sr. Software Engineer, Data Platform",Software Engineering,y
+cca5ee9d-5981-43a9-83d2-25dfbc54447f,hyperexponential,Associate Delivery Engineer (Poland),Model Development,n
+6a4c31b3-151c-48e5-9e0a-7458426e0783,Encord,Senior Machine Learning Engineer,Machine Learning,y
+0f642031-c7a1-4bd3-b798-8e0ec8cd616f,Mimica,Senior/Lead AI Engineer - Remote (Europe),Machine Learning,y
+5a827018-a319-4c9c-9a9f-981fee913efe,EliseAI,Senior Data Engineer,Engineering,y
+da4c71d5-0cfd-4dc1-852c-74d9fc3f8742,Alloy,Senior Machine Learning Engineer,Engineering,y
+93338726-0508-457b-b341-e32d5e2988fe,CuspAI,"Ecosystem Manager, AI Materials Foundry",Commercial Partnerships,n
+a262473f-338c-4ff4-8f05-c5dacfffc8ce,Form3,Senior Platform Security Engineer - AI Resilience & Security Enhancements (Contract),Software,n
+781f87f5-0a89-429b-a210-f0e9e7259f27,Cohere Health,Sr. Clinical Configuration Analyst,Decisioning and Insights,n
+ca3496a3-3823-4b2a-9c0c-e647dadb663a,Hi Marley,Implementation Consultant,Deployment & Learning,n
+19996555-989e-4d22-909f-35aca4e30c0e,Kafene,"Business Development Manager, Piedmont Triad",Business Development,n
+0a1a4618-1a1b-4cea-9b6c-e1ff00033e7f,Encord,"Research Communications Lead, Physical AI",Machine Learning,n
+b49fec4e-a6d5-4a0d-be91-bbd057a9df9d,Circadia Health,Senior Machine Learning Engineer,Engineering,y
+4f46458c-4cb6-46d8-aba5-ea54d4b62dae,EvolutionIQ,Senior Machine Learning (ML) Engineer (AI Insurtech),Engineering,y
+414ccf06-6417-4c5f-bef2-645f15701daa,Tulip,"Software Engineer, Agentic AI",Engineering,n
+b82d48db-5581-4161-838e-69b468bcfb9c,ElevenLabs,Research Engineer - Web Crawlers,Research Engineering,n
+ac9c6c3d-efd1-4bb3-8bc3-621a19c5e081,Norm AI,"Engineering Manager, Applied AI",Engineering,n
+931008a5-0b00-4eef-bb96-83a100dc8936,Flo Health,Senior/Lead Machine Learning Engineer,Engineering,y
+07e77231-4082-4155-b4df-3fd7e03857af,Enigma,"Staff/Senior Machine Learning Engineer, Match Team",Engineering,y
+bafe2851-b502-46de-b64a-349441493a11,Dataiku,Sr Data Platform Engineer,Enterprise Data & Analytics,y
+e79979e9-c795-4053-9cda-88ce126e2187,CuspAI,ML Researcher - Digital Twin,AI/ML,n
+3e6bdf7a-688e-4f33-a62f-0629dbf51a42,Cohere Health,"Senior Manager, Data Platform Engineering",Software Engineering,n
+a6d8da15-7c57-415a-9eae-537abfad290e,LemFi,Senior iOS Engineer - Wealth & Issuing,Wealth & Issuing,n
+80558186-e2a3-4afc-acb2-2a8b8dec7d3c,Limbic,Senior AI/ML Engineer,AI & Research,y
+30b771cc-f170-4a86-be5a-91d457b16399,Talkiatry,"Referral, Patient Care Coordinator",Patient Care Coordination,n
+a55955a7-b05e-49ec-aa07-9b92f087349d,PhysicsX,Senior Machine Learning Engineer,Field Engineering,y
+c41f35da-de89-4ef4-9163-f5a51dd7fe5e,Layer Health,Machine Learning Scientist,Data Science ,n
+1e4e6751-32e4-4089-969d-8cb673747d02,Modal,"Member of Technical Staff - Research, Post-Training",Engineering Department,n
+68d169d0-3501-4819-8452-2ac5a2bb245b,Wayflyer,Frontend Software Engineer,Engineering,n
+0685294f-93a4-4722-8c7b-dcdcc432227c,Liquid AI,Member of Technical Staff - Distributed Training,Research & Engineering,n
+4d0e83e3-c77d-4364-aadc-794a8237aca7,Movable Ink,"Senior Data Engineer, Event Data",Engineering,y
+7063def9-e665-4a58-981c-1021cce7e823,Kafene,"Business Development Manager, Macon",Business Development,n
+23defe7a-80a9-4082-8e5a-7ab47f5cb86a,Modal,Member of Technical Staff - ML Performance,Engineering Department,n
+03d96905-b428-4acf-b4d1-8d997d0597e2,Rho,Senior Data Engineer,Engineering,y
+6ac7f7ff-f1f0-49b2-aee1-12aceb32cafa,Salsify,Managed Services Consultant,Customer Services,n
+fa2f71d3-c3c8-4879-abb6-0e695c5c0b39,Payhawk,Software Engineer,Engineering,n
+05fab590-ad48-4d00-8346-9f9eed755894,Imprint,Staff Data Engineer,Engineering,y
+175ea84a-010c-4c8a-98bc-9330d7ff8cd3,PhysicsX,Principal Machine Learning Engineer,Field Engineering,n
+46eae634-979d-44d3-88cf-432793096d66,Prolific,Data Engineer,Data & AI,n
+4103d9ae-2761-4c96-9cb1-6362601f2467,Liquid AI,"Member of Technical Staff - ML Research Engineer, Pre-Training Data",Research & Engineering,n
+03130933-91e1-49b3-b597-b59e6f953834,Cohere Health,Senior Data Engineer,Software Engineering,y
+0afb8fec-1620-4ea1-b62e-8b3f349b1538,Limbic,AI/ML Engineer,AI & Research,n
+c30f7cd6-001d-45d6-8613-d9d2253fae9a,PhysicsX,Senior Research Machine Learning Engineer - Large Physics Models,Research,y
+8d323c4a-659d-45ba-953c-02f29e42db57,Liquid AI,"Member of Technical Staff - Post-Training, Evaluations",Research & Engineering,n
+e765958e-fe1f-4bb2-ae3a-d6f8a498a66c,PhysicsX,Systems Engineer,IT & InfoSec,n
+f345cb4b-f54c-4806-a50e-b48e9d0ea84a,Signal AI,Senior AI Native Engineer,Technology,n
+b646518d-87c5-4224-b03e-c749d5ea1c5c,Sylvera,Account Executive,Commercial,n
